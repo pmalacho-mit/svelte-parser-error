@@ -1,6 +1,9 @@
 # Recreation
 
+(Devcontainer config included for convenience, running node 20)
+
 ```
+npm install
 npm run dev
 ```
 
